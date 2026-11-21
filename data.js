@@ -1,7 +1,7 @@
 window.healthData = {
  closures: {
   name: "Closure",
-  timestamp: 1794297600,
+  timestamp: 1795185000,
   url: "https://www.gov.mb.ca/health/publichealth/environmentalhealth/protection/docs/hpr/closures.pdf",
   items: [
    {
@@ -77,9 +77,10 @@ window.healthData = {
     addr: "30 Gimli Road Matlock, MB",
     type: "Food Service Establishment",
     start: 1791417600,
-    end: 4294967295,
+    end: 1793836800,
     info: {
      "Closure date": "Oct 8/26",
+     "Re-open date": "Nov 5/26",
      "Reason(s)": "As an operator, fail to take effective measures against the entry and presence of rodents. As an operator, did prepare food under insanitary conditions."
     },
     maps: {
