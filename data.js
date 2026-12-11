@@ -1,9 +1,25 @@
 window.healthData = {
  closures: {
   name: "Closure",
-  timestamp: 1795185000,
+  timestamp: 1796896800,
   url: "https://www.gov.mb.ca/health/publichealth/environmentalhealth/protection/docs/hpr/closures.pdf",
   items: [
+   {
+    name: "CHARLESWOOD PIZZA DEPOT",
+    addr: "3617 Roblin Boulevard Winnipeg, MB",
+    type: "Food Service Establishment",
+    start: 1796688000,
+    end: 4294967295,
+    info: {
+     "Closure date": "Dec 8/26",
+     "Reason(s)": "As an operator failed to maintain the toilet and hand-washing facilities in good repair. Fail to ensure that the establishment is maintained in good repair and kept clean."
+    },
+    maps: {
+     url: "https://www.google.com/maps/preview/place/@49.8688496,-97.2602588,2570a,13.1y/data=!4m2!3m1!1s0x52ea0be741c80917:0xa4ca03a739c22ae8",
+     lat: 49.8688496,
+     lon: -97.2602588
+    }
+   },
    {
     name: "CHICKEN DELIGHT",
     addr: "1349 Pembina Highway Winnipeg, MB",
