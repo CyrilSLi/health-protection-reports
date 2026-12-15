@@ -1,17 +1,34 @@
 window.healthData = {
  closures: {
   name: "Closure",
-  timestamp: 1796896800,
+  timestamp: 1797321600,
   url: "https://www.gov.mb.ca/health/publichealth/environmentalhealth/protection/docs/hpr/closures.pdf",
   items: [
+   {
+    name: "KOYA JAPAN",
+    addr: "1230-1120 Grant Avenue Winnipeg, MB",
+    type: "Food Service Establishment",
+    start: 1797206400,
+    end: 4294967295,
+    info: {
+     "Closure date": "Dec 14/26",
+     "Reason(s)": "As an operator, did prepare food under insanitary conditions. Fail to take effective measures against the entry and presence of rodents. Fail to ensure foods are stored protected from contamination."
+    },
+    maps: {
+     url: "https://www.google.com/maps/preview/place/@49.857168,-97.165605,2570a,13.1y/data=!4m2!3m1!1s0x52ea744001d6aca3:0x9eea5afeb62fe593",
+     lat: 49.857168,
+     lon: -97.165605
+    }
+   },
    {
     name: "CHARLESWOOD PIZZA DEPOT",
     addr: "3617 Roblin Boulevard Winnipeg, MB",
     type: "Food Service Establishment",
     start: 1796688000,
-    end: 4294967295,
+    end: 1796947200,
     info: {
      "Closure date": "Dec 8/26",
+     "Re-open date": "Dec 11/26",
      "Reason(s)": "As an operator failed to maintain the toilet and hand-washing facilities in good repair. Fail to ensure that the establishment is maintained in good repair and kept clean."
     },
     maps: {
