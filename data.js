@@ -1,9 +1,25 @@
 window.healthData = {
  closures: {
   name: "Closure",
-  timestamp: 1797321600,
+  timestamp: 1797436800,
   url: "https://www.gov.mb.ca/health/publichealth/environmentalhealth/protection/docs/hpr/closures.pdf",
   items: [
+   {
+    name: "BEST PIZZA & DONAIR",
+    addr: "1469 Pembina Highway Winnipeg, MB",
+    type: "Food Service Establishment",
+    start: 1797379200,
+    end: 4294967295,
+    info: {
+     "Closure date": "Dec 16/26",
+     "Reason(s)": "As an operator, did prepare food under insanitary conditions. Fail to ensure that the establishment is maintained in good repair and kept clean. Fail to ensure food contact surfaces are clean and sanitized and protected from contamination."
+    },
+    maps: {
+     url: "https://www.google.com/maps/preview/place/@49.8360051,-97.1509988,2570a,13.1y/data=!4m2!3m1!1s0x52ea75cc43e9e351:0xdc9b4d4506225a1a",
+     lat: 49.8360051,
+     lon: -97.1509988
+    }
+   },
    {
     name: "KOYA JAPAN",
     addr: "1230-1120 Grant Avenue Winnipeg, MB",
